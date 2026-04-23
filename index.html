@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMRV & Associates | Chartered Accountants | Hyderabad</title>
+<meta name="description" content="AMRV & Associates – Premier Chartered Accountants in Hyderabad. Expert in Tax Planning, GST, Company Incorporation, Audit & Financial Advisory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --black: #000000;
+    --white: #FFFFFF;
+    --silver: #C0C0C0;
+    --grey: #7A7A7A;
+    --light-grey: #EAEAEA;
+    --dark-grey: #1a1a1a;
+    --mid-grey: #3a3a3a;
+    --gold: #b8a06a;
+    --gold-light: #d4bb8a;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--black);
+    overflow-x: hidden;
+  }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--light-grey); }
+  ::-webkit-scrollbar-thumb { background: var(--black); }
+
+  /* ── CUSTOM CURSOR ── */
+  .cursor {
+    width: 10px; height: 10px;
+    background: var(--black);
+    border-radius: 50%;
+    position: fixed; top: 0; left: 0;
+    pointer-events: none; z-index: 9999;
+    transition: transform 0.15s ease;
+    mix-blend-mode: difference;
+  }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1.5px solid var(--black);
+    border-radius: 50%;
+    position: fixed; top: 0; left: 0;
+    pointer-events: none; z-index: 9998;
+    transition: transform 0.4s ease, width 0.3s, height 0.3s;
+    mix-blend-mode: difference;
+  }
+
+  /* ── NAVBAR ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 0 60px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 80px;
+    transition: all 0.4s ease;
+  }
+  nav.scrolled {
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--light-grey);
+    height: 64px;
+    box-shadow: 0 2px 40px rgba(0,0,0,0.06);
+  }
+  .nav-logo {
+    display: flex; flex-direction: column;
+    text-decoration: none;
+  }
+  .nav-logo-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 700;
+    color: var(--white); letter-spacing: 3px;
+    transition: color 0.4s;
+  }
+  nav.scrolled .nav-logo-main { color: var(--black); }
+  .nav-logo-sub {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px; font-weight: 400;
+    color: var(--silver); letter-spacing: 4px;
+    text-transform: uppercase;
+    transition: color 0.4s;
+  }
+  nav.scrolled .nav-logo-sub { color: var(--grey); }
+  .nav-links {
+    display: flex; gap: 36px; align-items: center;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 12px; font-weight: 500;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s;
+  }
+  nav.scrolled .nav-links a { color: var(--grey); }
+  .nav-links a::after {
+    content: '';
+    position: absolute; bottom: -4px; left: 0; right: 100%;
+    height: 1px; background: var(--gold);
+    transition: right 0.3s ease;
+  }
+  .nav-links a:hover::after { right: 0; }
+  .nav-links a:hover { color: var(--white); }
+  nav.scrolled .nav-links a:hover { color: var(--black); }
+  .nav-cta {
+    padding: 10px 28px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.5);
+    color: var(--white) !important;
+    font-size: 11px !important;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease !important;
+  }
+  .nav-cta:hover {
+    background: var(--white) !important;
+    color: var(--black) !important;
+    border-color: var(--white) !important;
+  }
+  nav.scrolled .nav-cta {
+    border-color: var(--black) !important;
+    color: var(--black) !important;
+  }
+  nav.scrolled .nav-cta:hover {
+    background: var(--black) !important;
+    color: var(--white) !important;
+  }
+  .nav-cta::after { display: none !important; }
+  .hamburger {
+    display: none; flex-direction: column; gap: 5px; cursor: pointer;
+    background: none; border: none; padding: 8px;
+  }
+  .hamburger span {
+    display: block; width: 24px; height: 1.5px;
+    background: var(--white); transition: all 0.3s;
+  }
+  nav.scrolled .hamburger span { background: var(--black); }
+
+  /* ── HERO ── */
+  .hero {
+    height: 100vh; min-height: 700px;
+    position: relative;
+    display: flex; align-items: center;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1800&q=80') center/cover no-repeat;
+  }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.55) 60%, rgba(0,0,0,0.3) 100%);
+  }
+  .hero-grain {
+    position: absolute; inset: 0; opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  }
+  .hero-content {
+    position: relative; z-index: 2;
+    max-width: 900px;
+    padding: 0 80px;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid rgba(192,192,192,0.4);
+    padding: 8px 20px;
+    margin-bottom: 36px;
+    opacity: 0; animation: fadeUp 0.8s 0.3s forwards;
+  }
+  .hero-badge-dot {
+    width: 6px; height: 6px;
+    background: var(--gold); border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  .hero-badge span {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--silver);
+  }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(52px, 7vw, 96px);
+    font-weight: 300; line-height: 1.05;
+    color: var(--white);
+    opacity: 0; animation: fadeUp 0.9s 0.5s forwards;
+  }
+  .hero h1 em {
+    font-style: italic; font-weight: 400;
+    color: var(--gold-light);
+  }
+  .hero-sub {
+    font-size: 16px; font-weight: 300; line-height: 1.7;
+    color: rgba(255,255,255,0.7);
+    max-width: 540px;
+    margin: 24px 0 44px;
+    opacity: 0; animation: fadeUp 0.9s 0.7s forwards;
+  }
+  .hero-btns {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    opacity: 0; animation: fadeUp 0.9s 0.9s forwards;
+  }
+  .btn-primary {
+    padding: 16px 44px;
+    background: var(--white);
+    color: var(--black);
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    text-decoration: none;
+    border: none; cursor: pointer;
+    transition: all 0.35s ease;
+    position: relative; overflow: hidden;
+  }
+  .btn-primary::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: var(--gold);
+    transform: translateX(-100%);
+    transition: transform 0.35s ease;
+    z-index: 0;
+  }
+  .btn-primary:hover::before { transform: translateX(0); }
+  .btn-primary span { position: relative; z-index: 1; }
+  .btn-secondary {
+    padding: 16px 44px;
+    background: transparent;
+    color: var(--white);
+    font-size: 11px; font-weight: 500;
+    letter-spacing: 3px; text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.4);
+    cursor: pointer;
+    transition: all 0.35s ease;
+  }
+  .btn-secondary:hover {
+    border-color: var(--white);
+    background: rgba(255,255,255,0.08);
+  }
+  .hero-scroll {
+    position: absolute; bottom: 40px; left: 80px;
+    display: flex; align-items: center; gap: 12px;
+    opacity: 0; animation: fadeIn 1s 1.4s forwards;
+  }
+  .hero-scroll-line {
+    width: 50px; height: 1px;
+    background: rgba(255,255,255,0.3);
+    position: relative; overflow: hidden;
+  }
+  .hero-scroll-line::after {
+    content: '';
+    position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+    background: var(--white);
+    animation: scrollLine 2s 1.5s infinite;
+  }
+  .hero-scroll span {
+    font-size: 10px; letter-spacing: 3px;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+  }
+  .hero-stat-bar {
+    position: absolute; bottom: 0; right: 0;
+    display: flex;
+    opacity: 0; animation: fadeIn 1s 1.2s forwards;
+  }
+  .hero-stat {
+    padding: 28px 40px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(255,255,255,0.12);
+    border-right: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+  }
+  .hero-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; font-weight: 600;
+    color: var(--white); display: block;
+  }
+  .hero-stat-label {
+    font-size: 9px; letter-spacing: 2px;
+    color: var(--silver); text-transform: uppercase;
+    margin-top: 4px; display: block;
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--black);
+    padding: 28px 60px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 24px; flex-wrap: wrap;
+  }
+  .trust-item {
+    display: flex; align-items: center; gap: 14px;
+  }
+  .trust-icon {
+    width: 40px; height: 40px;
+    border: 1px solid rgba(192,192,192,0.25);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--silver); font-size: 14px;
+    flex-shrink: 0;
+  }
+  .trust-text-main {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 600;
+    color: var(--white);
+  }
+  .trust-text-sub {
+    font-size: 10px; letter-spacing: 2px;
+    color: var(--grey); text-transform: uppercase;
+  }
+  .trust-divider {
+    width: 1px; height: 40px;
+    background: rgba(255,255,255,0.1);
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 120px 80px; }
+  .section-label {
+    display: flex; align-items: center; gap: 14px;
+    margin-bottom: 20px;
+  }
+  .section-label-line { width: 40px; height: 1px; background: var(--gold); }
+  .section-label span {
+    font-size: 10px; font-weight: 500;
+    letter-spacing: 4px; text-transform: uppercase;
+    color: var(--grey);
+  }
+  .section-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 4vw, 58px);
+    font-weight: 400; line-height: 1.15;
+    color: var(--black);
+  }
+  .section-heading em { font-style: italic; color: var(--grey); }
+
+  /* ── SERVICES ── */
+  .services { background: var(--white); }
+  .services-intro {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: end;
+    margin-bottom: 70px;
+  }
+  .services-desc {
+    font-size: 16px; line-height: 1.8;
+    color: var(--grey); max-width: 440px;
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: var(--light-grey);
+  }
+  .service-card {
+    background: var(--white);
+    padding: 48px 40px;
+    position: relative; overflow: hidden;
+    transition: all 0.4s ease;
+    cursor: default;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: var(--black);
+    transform: translateY(100%);
+    transition: transform 0.45s cubic-bezier(0.4,0,0.2,1);
+    z-index: 0;
+  }
+  .service-card:hover::before { transform: translateY(0); }
+  .service-card-inner { position: relative; z-index: 1; }
+  .service-icon {
+    width: 52px; height: 52px;
+    border: 1px solid var(--light-grey);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; color: var(--black);
+    margin-bottom: 28px;
+    transition: all 0.4s;
+  }
+  .service-card:hover .service-icon {
+    border-color: rgba(255,255,255,0.2);
+    color: var(--gold);
+  }
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 11px; letter-spacing: 3px;
+    color: var(--silver); margin-bottom: 12px;
+    display: block;
+    transition: color 0.4s;
+  }
+  .service-card:hover .service-num { color: rgba(192,192,192,0.5); }
+  .service-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 600;
+    color: var(--black); margin-bottom: 14px;
+    line-height: 1.3;
+    transition: color 0.4s;
+  }
+  .service-card:hover .service-title { color: var(--white); }
+  .service-desc {
+    font-size: 13px; line-height: 1.7;
+    color: var(--grey);
+    transition: color 0.4s;
+  }
+  .service-card:hover .service-desc { color: rgba(255,255,255,0.6); }
+  .service-arrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: transparent; margin-top: 24px;
+    transition: all 0.4s;
+  }
+  .service-card:hover .service-arrow { color: var(--gold); }
+
+  /* ── ABOUT ── */
+  .about {
+    background: var(--black);
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 0; padding: 0;
+  }
+  .about-image {
+    position: relative; overflow: hidden;
+    min-height: 600px;
+  }
+  .about-image img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    filter: grayscale(30%);
+    transition: transform 0.8s ease;
+  }
+  .about-image:hover img { transform: scale(1.04); }
+  .about-image-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.2), transparent);
+  }
+  .about-content {
+    padding: 100px 80px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .about-content .section-label-line { background: var(--gold); }
+  .about-content .section-heading { color: var(--white); }
+  .about-body {
+    font-size: 15px; line-height: 1.9;
+    color: rgba(255,255,255,0.6);
+    margin: 28px 0 44px;
+  }
+  .about-features {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 24px; margin-bottom: 48px;
+  }
+  .about-feat {
+    display: flex; gap: 12px; align-items: flex-start;
+  }
+  .about-feat-icon {
+    width: 32px; height: 32px; flex-shrink: 0;
+    border: 1px solid rgba(192,192,192,0.2);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold); font-size: 12px;
+    margin-top: 2px;
+  }
+  .about-feat-text {
+    font-size: 13px; color: rgba(255,255,255,0.7);
+    line-height: 1.5;
+  }
+  .about-feat-title {
+    font-size: 13px; font-weight: 600;
+    color: var(--white); margin-bottom: 2px;
+  }
+  .btn-outline-white {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 36px;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.35s;
+    align-self: flex-start;
+  }
+  .btn-outline-white:hover {
+    background: var(--white); color: var(--black);
+  }
+
+  /* ── PROCESS ── */
+  .process { background: var(--light-grey); }
+  .process-header {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: end;
+    margin-bottom: 80px;
+  }
+  .process-steps {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+  }
+  .process-steps::before {
+    content: '';
+    position: absolute; top: 34px; left: 10%; right: 10%;
+    height: 1px; background: var(--silver); z-index: 0;
+  }
+  .process-step {
+    position: relative; z-index: 1;
+    text-align: center; padding: 0 20px;
+  }
+  .step-circle {
+    width: 68px; height: 68px;
+    border-radius: 50%;
+    border: 1px solid var(--silver);
+    background: var(--light-grey);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 28px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 600;
+    color: var(--black);
+    transition: all 0.3s;
+    position: relative;
+  }
+  .process-step:hover .step-circle {
+    background: var(--black); color: var(--white);
+    border-color: var(--black);
+    transform: scale(1.1);
+  }
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 600;
+    color: var(--black); margin-bottom: 10px;
+  }
+  .step-desc {
+    font-size: 12px; line-height: 1.7;
+    color: var(--grey);
+  }
+
+  /* ── GALLERY ── */
+  .gallery { padding: 80px; background: var(--white); }
+  .gallery-header {
+    display: flex; align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 48px;
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(2, 260px);
+    gap: 4px;
+  }
+  .gallery-item {
+    overflow: hidden; position: relative;
+    cursor: pointer;
+  }
+  .gallery-item:nth-child(1) { grid-column: span 5; grid-row: span 2; }
+  .gallery-item:nth-child(2) { grid-column: span 4; }
+  .gallery-item:nth-child(3) { grid-column: span 3; }
+  .gallery-item:nth-child(4) { grid-column: span 3; }
+  .gallery-item:nth-child(5) { grid-column: span 4; }
+  .gallery-item img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    filter: grayscale(20%);
+    transition: transform 0.7s ease, filter 0.5s;
+  }
+  .gallery-item:hover img {
+    transform: scale(1.06);
+    filter: grayscale(0%);
+  }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity 0.4s;
+  }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-overlay i { color: var(--white); font-size: 22px; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials { background: var(--white); }
+  .testi-header {
+    text-align: center; margin-bottom: 70px;
+  }
+  .testi-header .section-label { justify-content: center; }
+  .rating-display {
+    display: flex; align-items: center; gap: 12px;
+    justify-content: center; margin-top: 20px;
+  }
+  .stars-big { color: var(--gold); font-size: 22px; }
+  .rating-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px; font-weight: 600;
+    color: var(--black);
+  }
+  .rating-sub { font-size: 12px; color: var(--grey); line-height: 1.4; }
+  .testi-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .testi-card {
+    padding: 44px 40px;
+    border: 1px solid var(--light-grey);
+    position: relative;
+    transition: all 0.4s ease;
+    background: var(--white);
+  }
+  .testi-card:hover {
+    border-color: transparent;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.1);
+    transform: translateY(-6px);
+  }
+  .testi-card-featured {
+    background: var(--black);
+    border-color: var(--black);
+  }
+  .testi-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 60px; line-height: 0.8;
+    color: var(--light-grey);
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+  .testi-card-featured .testi-quote { color: rgba(255,255,255,0.1); }
+  .testi-stars { color: var(--gold); font-size: 13px; margin-bottom: 18px; }
+  .testi-text {
+    font-size: 14px; line-height: 1.8;
+    color: var(--grey); margin-bottom: 32px;
+  }
+  .testi-card-featured .testi-text { color: rgba(255,255,255,0.6); }
+  .testi-author {
+    display: flex; align-items: center; gap: 14px;
+  }
+  .testi-avatar {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--light-grey);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px; font-weight: 600;
+    color: var(--black); flex-shrink: 0;
+    border: 1px solid var(--light-grey);
+  }
+  .testi-card-featured .testi-avatar {
+    background: rgba(255,255,255,0.1);
+    color: var(--white);
+    border-color: rgba(255,255,255,0.1);
+  }
+  .testi-name {
+    font-size: 14px; font-weight: 600; color: var(--black);
+  }
+  .testi-card-featured .testi-name { color: var(--white); }
+  .testi-role { font-size: 11px; color: var(--grey); margin-top: 2px; }
+  .testi-card-featured .testi-role { color: rgba(255,255,255,0.4); }
+
+  /* ── PRICING ── */
+  .pricing { background: var(--black); }
+  .pricing .section-heading { color: var(--white); }
+  .pricing-header {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: end;
+    margin-bottom: 70px;
+  }
+  .pricing-desc { font-size: 15px; line-height: 1.8; color: rgba(255,255,255,0.5); }
+  .pricing-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 1px; background: rgba(255,255,255,0.06);
+  }
+  .price-card {
+    background: var(--black);
+    padding: 56px 44px;
+    position: relative; overflow: hidden;
+    transition: background 0.4s;
+  }
+  .price-card-featured {
+    background: var(--white);
+  }
+  .price-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 2px;
+    background: transparent;
+    transition: background 0.4s;
+  }
+  .price-card-featured::before { background: var(--gold); }
+  .price-card:not(.price-card-featured):hover { background: #0d0d0d; }
+  .price-tier {
+    font-size: 10px; letter-spacing: 4px; text-transform: uppercase;
+    color: var(--grey); margin-bottom: 28px;
+    display: block;
+  }
+  .price-card-featured .price-tier { color: var(--grey); }
+  .price-amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px; font-weight: 300;
+    color: var(--white); line-height: 1;
+    margin-bottom: 4px;
+  }
+  .price-card-featured .price-amount { color: var(--black); }
+  .price-period {
+    font-size: 11px; color: var(--grey);
+    margin-bottom: 36px; display: block;
+  }
+  .price-features {
+    list-style: none; margin-bottom: 48px;
+  }
+  .price-features li {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 13px; color: rgba(255,255,255,0.6);
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+  }
+  .price-card-featured .price-features li {
+    color: var(--grey);
+    border-bottom-color: var(--light-grey);
+  }
+  .price-features li i { color: var(--gold); font-size: 10px; }
+  .price-features li.disabled { opacity: 0.3; }
+  .price-features li.disabled i { color: var(--grey); }
+  .btn-price {
+    display: block; width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.2);
+    color: var(--white);
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  .btn-price:hover {
+    background: var(--white); color: var(--black);
+    border-color: var(--white);
+  }
+  .price-card-featured .btn-price {
+    background: var(--black); color: var(--white);
+    border-color: var(--black);
+  }
+  .price-card-featured .btn-price:hover { background: var(--dark-grey); }
+  .price-badge {
+    position: absolute; top: 24px; right: 24px;
+    background: var(--gold);
+    color: var(--black);
+    font-size: 9px; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    padding: 5px 10px;
+  }
+
+  /* ── FAQ ── */
+  .faq { background: var(--light-grey); }
+  .faq-layout {
+    display: grid; grid-template-columns: 1fr 2fr;
+    gap: 80px; align-items: start;
+  }
+  .faq-sidebar { position: sticky; top: 100px; }
+  .faq-sidebar p {
+    font-size: 14px; line-height: 1.8;
+    color: var(--grey); margin: 20px 0 36px;
+  }
+  .faq-contact-link {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--black); text-decoration: none;
+    border-bottom: 1px solid var(--black); padding-bottom: 2px;
+    transition: opacity 0.3s;
+  }
+  .faq-contact-link:hover { opacity: 0.6; }
+  .faq-list { display: flex; flex-direction: column; gap: 0; }
+  .faq-item {
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    overflow: hidden;
+  }
+  .faq-question {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 28px 0; cursor: pointer;
+    transition: opacity 0.3s;
+  }
+  .faq-question:hover { opacity: 0.7; }
+  .faq-q-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px; font-weight: 500;
+    color: var(--black);
+  }
+  .faq-toggle {
+    width: 32px; height: 32px; flex-shrink: 0;
+    border: 1px solid var(--black);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; color: var(--black);
+    transition: all 0.3s;
+    margin-left: 20px;
+  }
+  .faq-item.open .faq-toggle {
+    background: var(--black); color: var(--white);
+    transform: rotate(45deg);
+  }
+  .faq-answer {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s;
+  }
+  .faq-item.open .faq-answer { max-height: 300px; }
+  .faq-answer p {
+    padding-bottom: 28px;
+    font-size: 14px; line-height: 1.8;
+    color: var(--grey);
+  }
+
+  /* ── CTA ── */
+  .cta-section {
+    padding: 0;
+    position: relative;
+    overflow: hidden;
+    min-height: 520px;
+    display: flex; align-items: center;
+  }
+  .cta-bg {
+    position: absolute; inset: 0;
+    background: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1800&q=80') center/cover;
+  }
+  .cta-overlay {
+    position: absolute; inset: 0;
+    background: rgba(0,0,0,0.85);
+  }
+  .cta-content {
+    position: relative; z-index: 2;
+    text-align: center; width: 100%;
+    padding: 100px 80px;
+  }
+  .cta-label {
+    font-size: 10px; letter-spacing: 5px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 24px;
+  }
+  .cta-heading {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 5vw, 72px);
+    font-weight: 300; line-height: 1.1;
+    color: var(--white);
+    margin-bottom: 20px;
+  }
+  .cta-heading em { font-style: italic; color: var(--gold-light); }
+  .cta-sub {
+    font-size: 16px; color: rgba(255,255,255,0.6);
+    max-width: 500px; margin: 0 auto 48px;
+    line-height: 1.7;
+  }
+  .cta-btns {
+    display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+  }
+  .btn-cta-primary {
+    padding: 18px 52px;
+    background: var(--white); color: var(--black);
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    text-decoration: none; border: none;
+    cursor: pointer; transition: all 0.35s;
+  }
+  .btn-cta-primary:hover { background: var(--gold); color: var(--black); }
+  .btn-cta-secondary {
+    padding: 18px 52px;
+    background: transparent; color: var(--white);
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid rgba(255,255,255,0.3);
+    transition: all 0.35s;
+  }
+  .btn-cta-secondary:hover {
+    border-color: var(--white);
+    background: rgba(255,255,255,0.06);
+  }
+  .cta-contact-row {
+    display: flex; align-items: center; justify-content: center;
+    gap: 40px; margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .cta-contact-item {
+    display: flex; align-items: center; gap: 12px;
+    color: rgba(255,255,255,0.7); font-size: 14px;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .cta-contact-item:hover { color: var(--white); }
+  .cta-contact-item i { color: var(--gold); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #050505;
+    padding: 80px 80px 40px;
+  }
+  .footer-top {
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px; padding-bottom: 60px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+  .footer-brand { }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px; font-weight: 700;
+    color: var(--white); letter-spacing: 3px;
+    margin-bottom: 6px;
+  }
+  .footer-logo-sub {
+    font-size: 9px; letter-spacing: 3px;
+    color: var(--grey); text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .footer-desc {
+    font-size: 13px; line-height: 1.8;
+    color: rgba(255,255,255,0.35);
+    margin-bottom: 28px;
+  }
+  .footer-socials {
+    display: flex; gap: 10px;
+  }
+  .footer-social {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(255,255,255,0.1);
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.4); font-size: 13px;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .footer-social:hover {
+    border-color: var(--gold); color: var(--gold);
+  }
+  .footer-col-title {
+    font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 24px;
+  }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 12px; }
+  .footer-links a {
+    font-size: 13px; color: rgba(255,255,255,0.35);
+    text-decoration: none; transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--white); }
+  .footer-contact-item {
+    display: flex; align-items: flex-start; gap: 10px;
+    margin-bottom: 16px;
+    font-size: 13px; color: rgba(255,255,255,0.35);
+  }
+  .footer-contact-item i {
+    color: var(--gold); font-size: 12px; margin-top: 2px;
+    flex-shrink: 0;
+  }
+  .footer-bottom {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 36px;
+    flex-wrap: wrap; gap: 16px;
+  }
+  .footer-copy {
+    font-size: 11px; color: rgba(255,255,255,0.2);
+    letter-spacing: 1px;
+  }
+  .footer-legal { display: flex; gap: 24px; }
+  .footer-legal a {
+    font-size: 11px; color: rgba(255,255,255,0.2);
+    text-decoration: none; transition: color 0.3s;
+  }
+  .footer-legal a:hover { color: rgba(255,255,255,0.5); }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0; transform: translateY(40px);
+    transition: all 0.8s cubic-bezier(0.4,0,0.2,1);
+  }
+  .reveal.visible {
+    opacity: 1; transform: translateY(0);
+  }
+  .reveal-left {
+    opacity: 0; transform: translateX(-40px);
+    transition: all 0.8s cubic-bezier(0.4,0,0.2,1);
+  }
+  .reveal-left.visible { opacity: 1; transform: translateX(0); }
+  .reveal-right {
+    opacity: 0; transform: translateX(40px);
+    transition: all 0.8s cubic-bezier(0.4,0,0.2,1);
+  }
+  .reveal-right.visible { opacity: 1; transform: translateX(0); }
+  .delay-1 { transition-delay: 0.1s; }
+  .delay-2 { transition-delay: 0.2s; }
+  .delay-3 { transition-delay: 0.3s; }
+  .delay-4 { transition-delay: 0.4s; }
+  .delay-5 { transition-delay: 0.5s; }
+
+  /* ── MOBILE MENU ── */
+  .mobile-menu {
+    display: none;
+    position: fixed; inset: 0;
+    background: var(--black); z-index: 999;
+    flex-direction: column; align-items: center; justify-content: center;
+    gap: 32px;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px; color: var(--white);
+    text-decoration: none; letter-spacing: 2px;
+    transition: color 0.3s;
+  }
+  .mobile-menu a:hover { color: var(--gold); }
+  .mobile-close {
+    position: absolute; top: 28px; right: 28px;
+    background: none; border: none;
+    color: var(--white); font-size: 24px; cursor: pointer;
+  }
+
+  /* ── KEYFRAMES ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes scrollLine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.3); }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1200px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .pricing-grid { grid-template-columns: 1fr; gap: 4px; }
+    .testi-grid { grid-template-columns: repeat(2, 1fr); }
+    .process-steps { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+    .process-steps::before { display: none; }
+  }
+  @media (max-width: 900px) {
+    section { padding: 80px 40px; }
+    nav { padding: 0 32px; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-content { padding: 0 40px; }
+    .hero-stat-bar { display: none; }
+    .hero-scroll { left: 40px; }
+    .trust-bar { padding: 24px 40px; gap: 16px; }
+    .trust-divider { display: none; }
+    .services-intro { grid-template-columns: 1fr; gap: 20px; }
+    .about { grid-template-columns: 1fr; }
+    .about-image { min-height: 350px; }
+    .about-content { padding: 60px 40px; }
+    .process-header { grid-template-columns: 1fr; gap: 20px; }
+    .gallery { padding: 60px 40px; }
+    .gallery-grid {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: auto;
+    }
+    .gallery-item { grid-column: span 1 !important; grid-row: span 1 !important; height: 200px; }
+    .faq-layout { grid-template-columns: 1fr; gap: 40px; }
+    .faq-sidebar { position: static; }
+    .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+    .cta-contact-row { flex-direction: column; gap: 20px; }
+    .pricing-header { grid-template-columns: 1fr; gap: 20px; }
+  }
+  @media (max-width: 640px) {
+    section { padding: 70px 24px; }
+    nav { padding: 0 20px; }
+    .hero-content { padding: 0 24px; }
+    .gallery { padding: 60px 24px; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .about-features { grid-template-columns: 1fr; }
+    .footer-top { grid-template-columns: 1fr; }
+    footer { padding: 60px 24px 32px; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .cta-content { padding: 80px 24px; }
+    .trust-bar { padding: 20px 24px; }
+    .trust-item:nth-child(n+4) { display: none; }
+    .services-grid { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#process" onclick="closeMobile()">Process</a>
+  <a href="#testimonials" onclick="closeMobile()">Testimonials</a>
+  <a href="#pricing" onclick="closeMobile()">Pricing</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-main">AMRV & ASSOCIATES</div>
+    <div class="nav-logo-sub">Chartered Accountants · Est. Hyderabad</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#contact" class="nav-cta">Consult Now</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>Hyderabad's Premier CA Firm · 5.0 ★ Rating</span>
+    </div>
+    <h1>Where <em>Financial<br>Clarity</em> Meets<br>Excellence</h1>
+    <p class="hero-sub">Strategic financial counsel, meticulous compliance, and growth-focused advisory — trusted by 500+ businesses across Hyderabad and beyond.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary"><span>Book Free Consultation</span></a>
+      <a href="#services" class="btn-secondary">Explore Services</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+  <div class="hero-stat-bar">
+    <div class="hero-stat">
+      <span class="hero-stat-num">500+</span>
+      <span class="hero-stat-label">Clients Served</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">6+</span>
+      <span class="hero-stat-label">Years Experience</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">5.0</span>
+      <span class="hero-stat-label">Google Rating</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">57</span>
+      <span class="hero-stat-label">Verified Reviews</span>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <div class="trust-icon"><i class="fas fa-shield-alt"></i></div>
+    <div>
+      <div class="trust-text-main">ICAI Registered</div>
+      <div class="trust-text-sub">Certified Professionals</div>
+    </div>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <div class="trust-icon"><i class="fas fa-star"></i></div>
+    <div>
+      <div class="trust-text-main">5.0 / 5.0</div>
+      <div class="trust-text-sub">57 Google Reviews</div>
+    </div>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <div class="trust-icon"><i class="fas fa-building"></i></div>
+    <div>
+      <div class="trust-text-main">US Subsidiaries</div>
+      <div class="trust-text-sub">Cross-border Expertise</div>
+    </div>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <div class="trust-icon"><i class="fas fa-gavel"></i></div>
+    <div>
+      <div class="trust-text-main">Full Compliance</div>
+      <div class="trust-text-sub">RBI · GST · Income Tax · PF</div>
+    </div>
+  </div>
+  <div class="trust-divider"></div>
+  <div class="trust-item">
+    <div class="trust-icon"><i class="fas fa-clock"></i></div>
+    <div>
+      <div class="trust-text-main">Proactive Support</div>
+      <div class="trust-text-sub">Always Ahead of Schedule</div>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-intro">
+    <div>
+      <div class="section-label reveal"><div class="section-label-line"></div><span>Our Services</span></div>
+      <h2 class="section-heading reveal delay-1">Comprehensive<br><em>Financial Solutions</em></h2>
+    </div>
+    <p class="services-desc reveal delay-2">From incorporation to international compliance, we deliver end-to-end financial expertise tailored to your unique business needs — with precision, confidentiality, and unmatched responsiveness.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-card-inner">
+        <div class="service-icon"><i class="fas fa-file-invoice"></i></div>
+        <span class="service-num">01</span>
+        <h3 class="service-title">Tax Planning & ITR Filing</h3>
+        <p class="service-desc">Strategic personal & corporate tax planning that minimises liability while ensuring full statutory compliance. Accurate, on-time ITR filings for individuals, firms, and companies.</p>
+        <div class="service-arrow"><i class="fas fa-arrow-right"></i> Learn More</div>
+      </div>
+    </div>
+    <div class="service-card reveal delay-1">
+      <div class="service-card-inner">
+        <div class="service-icon"><i class="fas fa-receipt"></i></div>
+        <span class="service-num">02</span>
+        <h3 class="service-title">GST Advisory & Compliance</h3>
+        <p class="service-desc">Complete GST registration, return filing, reconciliation, and litigation support. Expert advisory on GST structuring to optimise your working capital position.</p>
+        <div class="service-arrow"><i class="fas fa-arrow-right"></i> Learn More</div>
+      </div>
+    </div>
+    <div class="service-card reveal delay-2">
+      <div class="service-card-inner">
+        <div class="service-icon"><i class="fas fa-building"></i></div>
+        <span class="service-num">03</span>
+        <h3 class="service-title">Company Incorporation</h3>
+        <p class="service-desc">Seamless incorporation of Private Limited, LLP, OPC structures. We handle MCA filings, MOA/AOA drafting, PAN/TAN registration — end to end, fast and compliant.</p>
+        <div class="service-arrow"><i class="fas fa-arrow-right"></i> Learn More</div>
+      </div>
+    </div>
+    <div class="service-card reveal delay-1">
+      <div class="service-card-inner">
+        <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
+        <span class="service-num">04</span>
+        <h3 class="service-title">Audit & Assurance</h3>
+        <p class="service-desc">Statutory, Internal, Tax, and Concurrent Audits conducted with meticulous attention to detail. Our independent assurance provides confidence to stakeholders at every level.</p>
+        <div class="service-arrow"><i class="fas fa-arrow-right"></i> Learn More</div>
+      </div>
+    </div>
+    <div class="service-card reveal delay-2">
+      <div class="service-card-inner">
+        <div class="service-icon"><i class="fas fa-globe"></i></div>
+        <span class="service-num">05</span>
+        <h3 class="service-title">FEMA & RBI Compliance</h3>
+        <p class="service-desc">Expert advisory on foreign exchange transactions, FDI/ODI structuring, FEMA compliance, and cross-border regulatory filings. Trusted partner for US subsidiary setups in India.</p>
+        <div class="service-arrow"><i class="fas fa-arrow-right"></i> Learn More</div>
+      </div>
+    </div>
+    <div class="service-card reveal delay-3">
+      <div class="service-card-inner">
+        <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+        <span class="service-num">06</span>
+        <h3 class="service-title">Financial Advisory</h3>
+        <p class="service-desc">Strategic CFO-level guidance on cash flow, financial modeling, investment structuring, and business valuation. We help you make decisions with clarity and confidence.</p>
+        <div class="service-arrow"><i class="fas fa-arrow-right"></i> Learn More</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-image reveal-left">
+    <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=900&q=80" alt="AMRV Team at work">
+    <div class="about-image-overlay"></div>
+  </div>
+  <div class="about-content">
+    <div class="section-label reveal"><div class="section-label-line"></div><span>About the Firm</span></div>
+    <h2 class="section-heading reveal delay-1">Trusted Counsel,<br><em>Proven Results</em></h2>
+    <p class="about-body reveal delay-2">AMRV & Associates is a leading Chartered Accountancy firm headquartered in Banjara Hills, Hyderabad. Under the leadership of CA Anil and a dedicated team of professionals, we have built a reputation for proactive financial stewardship — anticipating client needs before they arise and delivering solutions that drive genuine business outcomes.</p>
+    <div class="about-features reveal delay-3">
+      <div class="about-feat">
+        <div class="about-feat-icon"><i class="fas fa-user-tie"></i></div>
+        <div>
+          <div class="about-feat-title">Expert Leadership</div>
+          <div class="about-feat-text">CA Anil leads with 6+ years of hands-on expertise across industries</div>
+        </div>
+      </div>
+      <div class="about-feat">
+        <div class="about-feat-icon"><i class="fas fa-handshake"></i></div>
+        <div>
+          <div class="about-feat-title">Client-First Approach</div>
+          <div class="about-feat-text">Long-term relationships built on trust, transparency, and results</div>
+        </div>
+      </div>
+      <div class="about-feat">
+        <div class="about-feat-icon"><i class="fas fa-bolt"></i></div>
+        <div>
+          <div class="about-feat-title">Proactive Delivery</div>
+          <div class="about-feat-text">Filings completed ahead of deadlines — every time</div>
+        </div>
+      </div>
+      <div class="about-feat">
+        <div class="about-feat-icon"><i class="fas fa-network-wired"></i></div>
+        <div>
+          <div class="about-feat-title">Cross-border Expertise</div>
+          <div class="about-feat-text">US subsidiary setups, FEMA, and international compliance</div>
+        </div>
+      </div>
+    </div>
+    <a href="https://calendly.com" target="_blank" class="btn-outline-white reveal delay-4">
+      Schedule a Meeting <i class="fas fa-arrow-right"></i>
+    </a>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="process-header">
+    <div>
+      <div class="section-label reveal"><div class="section-label-line"></div><span>How It Works</span></div>
+      <h2 class="section-heading reveal delay-1">Our Simple<br><em>4-Step Process</em></h2>
+    </div>
+    <p class="reveal delay-2" style="font-size:15px;line-height:1.8;color:var(--grey);max-width:400px;">We've refined our client onboarding to be as effortless as possible — so you can focus on your business while we handle the numbers.</p>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal">
+      <div class="step-circle">01</div>
+      <h3 class="step-title">Free Consultation</h3>
+      <p class="step-desc">Book a complimentary discovery call. We assess your situation, requirements, and financial goals in depth.</p>
+    </div>
+    <div class="process-step reveal delay-1">
+      <div class="step-circle">02</div>
+      <h3 class="step-title">Tailored Proposal</h3>
+      <p class="step-desc">Receive a detailed, transparent scope of services and fee structure — no hidden charges, ever.</p>
+    </div>
+    <div class="process-step reveal delay-2">
+      <div class="step-circle">03</div>
+      <h3 class="step-title">Execution</h3>
+      <p class="step-desc">Our expert team gets to work with precision — filings, compliance, advisory delivered ahead of schedule.</p>
+    </div>
+    <div class="process-step reveal delay-3">
+      <div class="step-circle">04</div>
+      <h3 class="step-title">Ongoing Support</h3>
+      <p class="step-desc">We stay by your side — quarterly reviews, regulatory updates, and always-on support for your growth journey.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<div class="gallery" id="gallery">
+  <div class="gallery-header">
+    <div>
+      <div class="section-label reveal"><div class="section-label-line"></div><span>Our World</span></div>
+      <h2 class="section-heading reveal delay-1">Inside <em>AMRV</em></h2>
+    </div>
+    <p class="reveal delay-2" style="font-size:13px;letter-spacing:2px;color:var(--grey);text-transform:uppercase;">Banjara Hills, Hyderabad</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Office interior">
+      <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80" alt="Team meeting">
+      <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?w=700&q=80" alt="Documents">
+      <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?w=700&q=80" alt="Consultation">
+      <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?w=800&q=80" alt="Financial analysis">
+      <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="testi-header">
+    <div class="section-label reveal"><div class="section-label-line"></div><span>Client Stories</span></div>
+    <h2 class="section-heading reveal delay-1">What Our Clients <em>Say</em></h2>
+    <div class="rating-display reveal delay-2">
+      <div class="stars-big">★★★★★</div>
+      <div class="rating-text">5.0</div>
+      <div class="rating-sub">Based on 57 verified<br>Google reviews</div>
+    </div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">Over the past six years, Mr. Anil and his team have provided exceptional support in managing our accounts, regulatory filings, and broader financial strategy. He consistently demonstrates a proactive approach, anticipating our needs well ahead of schedule.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">P</div>
+        <div>
+          <div class="testi-name">Pavan Rayana</div>
+          <div class="testi-role">Local Guide · 6-Year Client</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card testi-card-featured reveal delay-1">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">They helped us set up a US subsidiary in Hyderabad ensuring detailed compliance with RBI, GST, PF and Income Tax. Provides timely support and prompt response at all levels. Truly exceptional service.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">S</div>
+        <div>
+          <div class="testi-name">Sharanu Yadav</div>
+          <div class="testi-role">US Subsidiary Incorporation Client</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card reveal delay-2">
+      <div class="testi-quote">"</div>
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">This is one of the best CA Firms in Hyderabad. If anyone is looking for the best CA Firm, I strongly suggest AMRV AND ASSOCIATES. Extraordinary service — paid extra and it was truly worth every rupee.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">P</div>
+        <div>
+          <div class="testi-name">Pradeep Kumar</div>
+          <div class="testi-role">Long-term Business Client</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="pricing-header">
+    <div>
+      <div class="section-label reveal"><div class="section-label-line" style="background:var(--gold)"></div><span style="color:rgba(255,255,255,0.4)">Investment Plans</span></div>
+      <h2 class="section-heading reveal delay-1">Transparent<br><em style="color:var(--grey)">Pricing</em></h2>
+    </div>
+    <p class="pricing-desc reveal delay-2">Clear, fair, and value-driven fee structures — no surprises, no hidden costs. Every plan includes dedicated support from our senior CA team.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card reveal">
+      <span class="price-tier">Starter</span>
+      <div class="price-amount">₹4,999</div>
+      <span class="price-period">per month onwards</span>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> ITR Filing (Individual/Proprietor)</li>
+        <li><i class="fas fa-check"></i> GST Registration</li>
+        <li><i class="fas fa-check"></i> Basic GST Return Filing</li>
+        <li><i class="fas fa-check"></i> TDS Returns</li>
+        <li class="disabled"><i class="fas fa-times"></i> Company Incorporation</li>
+        <li class="disabled"><i class="fas fa-times"></i> Payroll Processing</li>
+        <li class="disabled"><i class="fas fa-times"></i> Statutory Audit</li>
+      </ul>
+      <a href="#contact" class="btn-price">Get Started</a>
+    </div>
+    <div class="price-card price-card-featured reveal delay-1">
+      <div class="price-badge">Most Popular</div>
+      <span class="price-tier">Business</span>
+      <div class="price-amount">₹14,999</div>
+      <span class="price-period" style="color:var(--grey)">per month onwards</span>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> All Starter Features</li>
+        <li><i class="fas fa-check"></i> Company/LLP Compliance</li>
+        <li><i class="fas fa-check"></i> Full GST Advisory</li>
+        <li><i class="fas fa-check"></i> Payroll Processing (up to 20)</li>
+        <li><i class="fas fa-check"></i> ROC Annual Filings</li>
+        <li><i class="fas fa-check"></i> Financial MIS Reports</li>
+        <li class="disabled"><i class="fas fa-times"></i> FEMA / RBI Filings</li>
+      </ul>
+      <a href="#contact" class="btn-price">Get Started</a>
+    </div>
+    <div class="price-card reveal delay-2">
+      <span class="price-tier">Enterprise</span>
+      <div class="price-amount">Custom</div>
+      <span class="price-period">tailored engagement</span>
+      <ul class="price-features">
+        <li><i class="fas fa-check"></i> All Business Features</li>
+        <li><i class="fas fa-check"></i> Statutory / Internal Audit</li>
+        <li><i class="fas fa-check"></i> FEMA & RBI Compliance</li>
+        <li><i class="fas fa-check"></i> US Subsidiary Setup</li>
+        <li><i class="fas fa-check"></i> CFO-Level Advisory</li>
+        <li><i class="fas fa-check"></i> Unlimited Payroll</li>
+        <li><i class="fas fa-check"></i> Dedicated Senior CA</li>
+      </ul>
+      <a href="#contact" class="btn-price">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="faq-layout">
+    <div class="faq-sidebar reveal-left">
+      <div class="section-label"><div class="section-label-line"></div><span>FAQ</span></div>
+      <h2 class="section-heading">Common<br><em>Questions</em></h2>
+      <p>Can't find what you're looking for? Our team is happy to clarify any doubts.</p>
+      <a href="tel:09986435189" class="faq-contact-link">Call Us Now <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="faq-list reveal-right">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-q-text">What documents are needed for ITR filing?</span>
+          <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="faq-answer"><p>Typically, you'll need Form 16/16A, bank statements, investment proofs (80C, 80D), property details, and your PAN/Aadhaar. For business owners, P&L statements and balance sheets are also required. We guide you through the full checklist during onboarding.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-q-text">How long does company incorporation take?</span>
+          <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="faq-answer"><p>With all documents in place, a Private Limited Company can be incorporated within 7–10 working days. LLP registrations typically take 8–12 days. Our team ensures the process is smooth and handles all MCA filings on your behalf.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Do you assist with setting up US subsidiaries in India?</span>
+          <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="faq-answer"><p>Absolutely. We have extensive experience in setting up Indian subsidiaries for US-based companies, covering RBI FEMA compliance, FDI structuring, GST registration, PF/ESIC setup, and ongoing statutory compliance management.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Can I switch to AMRV from another CA firm?</span>
+          <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="faq-answer"><p>Yes, absolutely. We make the transition seamless. Our team reviews your existing compliance history, identifies any gaps, and transitions all filings and records smoothly. We handle the NOC and communication with your previous accountant.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-q-text">What makes AMRV different from other CA firms?</span>
+          <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="faq-answer"><p>Our clients consistently cite our proactive approach — we flag issues and opportunities before they become problems. We're not just compliance-oriented; we're business growth partners. Our 5.0 Google rating across 57 reviews is testament to the trust clients place in us.</p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-q-text">Do you offer payroll processing services?</span>
+          <div class="faq-toggle"><i class="fas fa-plus"></i></div>
+        </div>
+        <div class="faq-answer"><p>Yes, we provide end-to-end payroll management including salary computation, TDS deductions, PF/ESIC contributions, payslip generation, and Form 16 issuance — ensuring your employees are paid accurately and your organisation remains fully compliant.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section" id="contact">
+  <div class="cta-bg"></div>
+  <div class="cta-overlay"></div>
+  <div class="cta-content">
+    <div class="cta-label reveal">— Ready to Transform Your Finances? —</div>
+    <h2 class="cta-heading reveal delay-1">Your Business Deserves<br><em>Extraordinary</em> Counsel</h2>
+    <p class="cta-sub reveal delay-2">Join 500+ businesses in Hyderabad who trust AMRV & Associates for their most critical financial decisions. Let's start with a free consultation.</p>
+    <div class="cta-btns reveal delay-3">
+      <a href="https://calendly.com" target="_blank" class="btn-cta-primary">Book Free Consultation</a>
+      <a href="tel:09986435189" class="btn-cta-secondary"><i class="fas fa-phone"></i> &nbsp;Call Now: 099864 35189</a>
+    </div>
+    <div class="cta-contact-row reveal delay-4">
+      <a href="tel:09986435189" class="cta-contact-item"><i class="fas fa-phone"></i> 099864 35189</a>
+      <a href="mailto:info@amrvassociates.com" class="cta-contact-item"><i class="fas fa-envelope"></i> info@amrvassociates.com</a>
+      <div class="cta-contact-item"><i class="fas fa-map-marker-alt"></i> 2nd Floor, Silver Oak, Banjara Hills Rd No.1, Hyderabad</div>
+      <div class="cta-contact-item"><i class="fas fa-clock"></i> Mon–Sat: 10am – 8pm</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">AMRV & ASSOCIATES</div>
+      <div class="footer-logo-sub">Chartered Accountants · Hyderabad</div>
+      <p class="footer-desc">Delivering exceptional financial expertise, compliance advisory, and strategic counsel to businesses across Hyderabad and beyond since our founding.</p>
+      <div class="footer-socials">
+        <a href="#" class="footer-social"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-google"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="footer-social"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Tax Planning & ITR</a></li>
+        <li><a href="#services">GST Advisory</a></li>
+        <li><a href="#services">Company Incorporation</a></li>
+        <li><a href="#services">Audit & Assurance</a></li>
+        <li><a href="#services">FEMA & RBI</a></li>
+        <li><a href="#services">Financial Advisory</a></li>
+        <li><a href="#services">Payroll Services</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-links">
+        <li><a href="#about">About the Firm</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#testimonials">Client Reviews</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contact</div>
+      <div class="footer-contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>2nd Floor, Silver Oak, 205/2A, Banjara Hills Rd No.1, Masab Tank, Hyderabad – 500034</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-phone"></i>
+        <span>099864 35189</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-clock"></i>
+        <span>Monday – Saturday<br>10:00 AM – 8:00 PM</span>
+      </div>
+      <div class="footer-contact-item">
+        <i class="fas fa-star" style="color:var(--gold)"></i>
+        <span>5.0 Rating · 57 Reviews<br>on Google Maps</span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 AMRV & Associates. All rights reserved. ICAI Registered CA Firm.</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Disclaimer</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Custom cursor
+const cursor = document.getElementById('cursor');
+const ring = document.getElementById('cursorRing');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cursor.style.transform = `translate(${mx - 5}px, ${my - 5}px)`;
+});
+function animateRing() {
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.transform = `translate(${rx - 18}px, ${ry - 18}px)`;
+  requestAnimationFrame(animateRing);
+}
+animateRing();
+document.querySelectorAll('a, button, .service-card, .faq-question').forEach(el => {
+  el.addEventListener('mouseenter', () => { ring.style.width = '54px'; ring.style.height = '54px'; ring.style.marginLeft = '-9px'; ring.style.marginTop = '-9px'; });
+  el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.marginLeft = '0'; ring.style.marginTop = '0'; });
+});
+
+// Navbar scroll
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Mobile menu
+const ham = document.getElementById('hamburger');
+const menu = document.getElementById('mobileMenu');
+const closeBtn = document.getElementById('mobileClose');
+ham.addEventListener('click', () => menu.classList.add('open'));
+closeBtn.addEventListener('click', () => menu.classList.remove('open'));
+function closeMobile() { menu.classList.remove('open'); }
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+revealEls.forEach(el => observer.observe(el));
+
+// FAQ accordion
+function toggleFaq(questionEl) {
+  const item = questionEl.parentElement;
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// Counter animation
+function animateCounter(el, end, suffix = '') {
+  let start = 0;
+  const step = end / 60;
+  const timer = setInterval(() => {
+    start += step;
+    if (start >= end) { el.textContent = end + suffix; clearInterval(timer); return; }
+    el.textContent = Math.floor(start) + suffix;
+  }, 25);
+}
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const nums = e.target.querySelectorAll('.hero-stat-num');
+      nums[0] && animateCounter(nums[0], 500, '+');
+      nums[1] && animateCounter(nums[1], 6, '+');
+      nums[3] && animateCounter(nums[3], 57);
+      counterObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+const statBar = document.querySelector('.hero-stat-bar');
+if (statBar) counterObserver.observe(statBar);
+</script>
+</body>
+</html>
